@@ -4,7 +4,7 @@ import './style.css'
 
 //localiza elemento <div id="app">
 //E coloca nossa interface dentro dele
-document.querySelector('#app').innerHTML =
+document.querySelector('#app').innerHTML =`
 /*
 min-h-screen = altura mínima da tela
 bg-slate-100 = fundo cinza claro
@@ -73,3 +73,4 @@ bg-slate-100 = fundo cinza claro
     </div>
   </main>
 </div>
+`
